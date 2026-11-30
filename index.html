@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theodore Bulleid – Restaurant and food photography, London</title>
+<meta name="description" content="Photographer based in London, shooting restaurant launches, menus and press imagery.">
+<!-- For link previews in emails and chats, change the image to a full address, e.g. https://theodorebulleid.net/images/01.jpg -->
+<meta property="og:title" content="Theodore Bulleid – Restaurant and food photography, London">
+<meta property="og:description" content="Restaurant launches, menus and press imagery.">
+<meta property="og:image" content="images/01.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#E8E8E4;--well:#D9D9D3;--ink:#1A1B1A;--mute:#5B5D59;--rule:#BFBFB8;--pad:clamp(18px,5vw,64px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.6 "Newsreader",Georgia,serif}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,.strip:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,.name{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:20px var(--pad)}
+.name{font-size:1.15rem;text-decoration:none}
+nav{display:flex;gap:1.5rem;font-size:1rem}
+h1{font-size:clamp(2rem,6.2vw,4.6rem);max-width:16ch;padding:clamp(12px,3vw,40px) var(--pad) clamp(20px,3vw,36px)}
+.strip{display:flex;gap:clamp(8px,1.2vw,16px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad);scroll-padding-inline:var(--pad);position:relative;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.strip::-webkit-scrollbar{display:none}
+.slide{flex:0 0 auto;scroll-snap-align:start;margin:0}
+.slide img{display:block;height:min(74vh,820px);width:auto;max-width:calc(100vw - 2 * var(--pad));background:var(--well);min-width:50vw}
+@media(min-width:800px){.slide img{min-width:28vw}}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:14px var(--pad) 0;min-height:3.5rem}
+.cap{margin:0;color:var(--mute);font-style:italic}
+.ctl{display:flex;align-items:center;gap:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctl button{width:44px;height:44px;border:1px solid var(--ink);border-radius:50%;background:transparent;color:var(--ink);font-size:1.25rem;cursor:pointer}
+.ctl button:hover{background:var(--ink);color:var(--paper)}
+@media(hover:none){.ctl button{display:none}}
+section{padding:clamp(48px,8vw,110px) var(--pad) 0}
+.cols{max-width:62rem;display:grid;grid-template-columns:1fr;gap:1rem 4rem}
+@media(min-width:800px){.cols{grid-template-columns:12rem 1fr}}
+h2{font-size:1.6rem}
+.cols p{margin:0 0 1em;max-width:60ch}
+.mail{font:700 clamp(1.5rem,4vw,2.6rem)/1.1 "Bricolage Grotesque",Arial,sans-serif;letter-spacing:-.02em;display:inline-block;margin-bottom:1.25rem;overflow-wrap:anywhere}
+ul.links{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.75rem}
+footer{padding:clamp(48px,8vw,100px) var(--pad) 32px;color:var(--mute);font-size:.95rem}
+</style>
+</head>
+<body>
+<header>
+  <a class="name" href="#top">Theodore Bulleid</a>
+  <nav aria-label="Page sections"><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+  <h1>Food and restaurant photography in London</h1>
+
+  <div class="strip" id="strip" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Photographs. Swipe or use the arrow keys."></div>
+  <div class="bar">
+    <p class="cap" id="cap"></p>
+    <div class="ctl">
+      <button type="button" id="prev" aria-label="Previous photo">&larr;</button>
+      <span id="count" aria-live="polite"></span>
+      <button type="button" id="next" aria-label="Next photo">&rarr;</button>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="cols">
+      <h2>About</h2>
+      <div>
+        <p>I’m a photographer based in London, working with restaurants, bars and the agencies behind them. I shoot launches, menus, interiors and the people in the room, delivered quickly and ready for press, web and social.</p>
+        <p>Recent restaurant work includes Aki, Napoli on the Road, Barang and Trogolo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="cols">
+      <h2>Contact</h2>
+      <div>
+        <a class="mail" href="mailto:contact@theodorebulleid.net">contact@theodorebulleid.net</a>
+        <p>Available for restaurant openings, menu shoots and press content. Tell me the venue and the date and I’ll reply with availability and a quote.</p>
+        <ul class="links">
+          <li><a href="https://www.instagram.com/bigdirecta">Instagram</a></li>
+          <li><a href="https://theodorebulleid.net/portfolio/Showreel.html">Showreel</a></li>
+          <!-- Add more links here, e.g. <li><a href="https://www.linkedin.com/in/...">LinkedIn</a></li> -->
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> Theodore Bulleid</footer>
+
+<script>
+// Edit this list. Put your photos in an "images" folder next to this file.
+// Each entry: [file name, caption shown under the photo (e.g. venue), description for screen readers]
+const photos = [
+  ["01.jpg","",""],["02.jpg","",""],["03.jpg","",""],["04.jpg","",""],["05.jpg","",""],
+  ["06.jpg","",""],["07.jpg","",""],["08.jpg","",""],["09.jpg","",""],["10.jpg","",""],
+  ["11.jpg","",""],["12.jpg","",""],["13.jpg","",""],["14.jpg","",""],["15.jpg","",""],
+  ["16.jpg","",""],["17.jpg","",""],["18.jpg","",""],["19.jpg","",""],["20.jpg","",""]
+];
+
+const strip = document.getElementById("strip");
+const cap = document.getElementById("cap");
+const count = document.getElementById("count");
+
+photos.forEach(([file, caption, alt], i) => {
+  const fig = document.createElement("figure");
+  fig.className = "slide";
+  const img = document.createElement("img");
+  img.src = "images/" + file;
+  img.alt = alt || caption || "Photograph " + (i + 1);
+  img.decoding = "async";
+  if (i > 1) img.loading = "lazy";
+  fig.appendChild(img);
+  strip.appendChild(fig);
+});
+
+const slides = [...strip.children];
+let current = 0;
+
+function update() {
+  const pad = parseFloat(getComputedStyle(strip).paddingLeft) || 0;
+  const x = strip.scrollLeft + pad;
+  let best = 0, bestDist = Infinity;
+  slides.forEach((s, i) => {
+    const d = Math.abs(s.offsetLeft - x);
+    if (d < bestDist) { bestDist = d; best = i; }
+  });
+  current = best;
+  count.textContent = (best + 1) + " / " + slides.length;
+  cap.textContent = photos[best][1];
+}
+
+function go(i) {
+  i = Math.max(0, Math.min(slides.length - 1, i));
+  slides[i].scrollIntoView({ inline: "start", block: "nearest" });
+}
+
+let ticking = false;
+strip.addEventListener("scroll", () => {
+  if (!ticking) { ticking = true; requestAnimationFrame(() => { update(); ticking = false; }); }
+});
+document.getElementById("prev").addEventListener("click", () => go(current - 1));
+document.getElementById("next").addEventListener("click", () => go(current + 1));
+strip.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight") { e.preventDefault(); go(current + 1); }
+  if (e.key === "ArrowLeft") { e.preventDefault(); go(current - 1); }
+});
+window.addEventListener("resize", update);
+document.getElementById("yr").textContent = new Date().getFullYear();
+update();
+</script>
+</body>
+</html>
